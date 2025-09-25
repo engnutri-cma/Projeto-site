@@ -14,3 +14,7 @@ main{
     box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.048);
 
 }
+
+img.lado{
+    float:right ;
+}
